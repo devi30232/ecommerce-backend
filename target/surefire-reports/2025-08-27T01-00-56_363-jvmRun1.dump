@@ -1,6 +1,6 @@
-# Created at 2025-08-27T00:29:39.195
+# Created at 2025-08-27T01:00:57.746
 System.exit() or native command error interrupted process checker.
-java.lang.IllegalStateException: Cannot use PPID 45800 process information. Going to use NOOP events.
+java.lang.IllegalStateException: Cannot use PPID 43116 process information. Going to use NOOP events.
 	at org.apache.maven.surefire.booter.PpidChecker.checkProcessInfo(PpidChecker.java:155)
 	at org.apache.maven.surefire.booter.PpidChecker.isProcessAlive(PpidChecker.java:116)
 	at org.apache.maven.surefire.booter.ForkedBooter$2.run(ForkedBooter.java:214)
